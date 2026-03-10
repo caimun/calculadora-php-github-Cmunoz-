@@ -1,7 +1,7 @@
 <?php
 $op = $_POST['op'];
 $n1 = $_POST['n1'];
-$n2 = $_POST['n2'];
+$n2 = $_POST['numero2'];
 
 if ($op == "s") {
     $res = $n1 + $n2;
